@@ -1,0 +1,105 @@
+{
+  "name": "ChronoSeal Official Evaluation Configuration",
+  "version": "1.0.0",
+  "seed": 1337,
+  "standaloneRpcUrl": "http://127.0.0.1:8545",
+  "kuboApiUrl": "http://127.0.0.1:5001",
+  "warmupRuns": 3,
+  "e1_gas": {
+    "runs": 3,
+    "custodianCounts": [3, 5, 7, 10, 20],
+    "cidLengths": [44, 46, 59],
+    "rsaKeySizes": [2048, 3072, 4096],
+    "scalingPairs": [
+      { "n": 5, "C": 3 },
+      { "n": 5, "C": 50 },
+      { "n": 5, "C": 100 },
+      { "n": 10, "C": 100 }
+    ]
+  },
+  "e2_crypto": {
+    "runs": 30,
+    "warmupRuns": 3,
+    "fileSizesMB": [1, 5, 20],
+    "maxFileMB": 50,
+    "runs50MB": 10,
+    "rsaKeySizes": [2048, 3072, 4096],
+    "rsaPayloadBytes": 32,
+    "shamirConfigs": [
+      { "k": 2, "n": 3 },
+      { "k": 3, "n": 5 },
+      { "k": 5, "n": 9 },
+      { "k": 10, "n": 20 }
+    ],
+    "sampleSubsets10_20": 1000
+  },
+  "e3_ipfs": {
+    "runs": 20,
+    "warmupRuns": 3,
+    "containerSizesMB": [1, 5, 20],
+    "addOptions": {
+      "chunker": "size-262144",
+      "cidVersion": 1,
+      "rawLeaves": true,
+      "pin": true
+    }
+  },
+  "e4_center": {
+    "runs": 30,
+    "warmupRuns": 3,
+    "paperSizeMB": 1,
+    "configs": [
+      { "k": 2, "n": 3 },
+      { "k": 3, "n": 5 },
+      { "k": 5, "n": 9 }
+    ]
+  },
+  "e5_e2e": {
+    "runs": 10,
+    "sweepRuns": 3,
+    "n": 5,
+    "k": 3,
+    "C": 3,
+    "baselinePollIntervalMs": 500,
+    "maxChildProcesses": 16,
+    "randomizeReleasePhase": true,
+    "phaseJitterExtraMs": 100,
+    "phaseSeed": 1337,
+    "modes": ["manual", "interval_1s", "interval_12s"],
+    "custodianPollIntervalsMs": [500, 2000, 5000],
+    "custodianSweepN": [3, 5, 7, 10],
+    "centerSweepC": [1, 10, 50, 100],
+    "paperSweepP": [1, 10, 50]
+  },
+  "e6_rejection": {
+    "earlyOffsetsSeconds": [1, 10, 3600, 86400],
+    "bitFlipTrials": 100,
+    "shamirConfigs": [
+      { "k": 2, "n": 3 },
+      { "k": 3, "n": 5 },
+      { "k": 5, "n": 9 }
+    ]
+  },
+  "e7_availability": {
+    "n": 5,
+    "k": 3,
+    "offlineCustodians": [0, 1, 2, 3, 4, 5],
+    "runs": 3,
+    "uptimeProbabilities": [0.90, 0.95, 0.99],
+    "l40RetryWindowMs": 10000,
+    "l40RetryIntervalMs": 500,
+    "l40LateStartMarginMs": 2000,
+    "l40InsideStartMs": 1000,
+    "l40ObserveMs": 6000,
+    "l40Runs": 2
+  },
+  "e8_overheads": {
+    "paperSizesMB": [1, 5, 20]
+  },
+  "e9_real_ipfs_e2e": {
+    "runs": 5,
+    "n": 5,
+    "k": 3,
+    "C": 3
+  }
+}

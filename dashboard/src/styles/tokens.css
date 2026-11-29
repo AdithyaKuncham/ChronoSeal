@@ -1,0 +1,26 @@
+/*
+ * ChronoSeal dashboard design tokens. The ONLY place colors are defined.
+ * --color-paper and --color-action are fixed by the project owner and must never be changed.
+ * Derived tokens may be adjusted only when the contrast test (test/unit/contrast.test.js) fails.
+ */
+:root {
+  --color-paper: #faf9f6;
+  --color-action: #c8501a;
+  --color-action-hover: #a8420f;
+  --color-action-pressed: #8f3809;
+  --color-text: #1f1d1a;
+  --color-text-muted: #5c574f;
+  --color-surface: #ffffff;
+  --color-border: #e4dfd6;
+  --color-success: #2f7d4f;
+  --color-warning: #956300; /* adjusted from proposed #a06a00, which failed 4.5:1 on --color-paper */
+  --color-error: #b3261e;
+  --color-info: #2a5f8f;
+  --color-disabled-bg: #d9d4ca;
+  --color-disabled-text: #5f5a52; /* adjusted from proposed #8a847a, which failed 4.5:1 on --color-disabled-bg */
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, "Liberation Mono", monospace;
+  --radius: 8px;
+  --space: 16px;
+}

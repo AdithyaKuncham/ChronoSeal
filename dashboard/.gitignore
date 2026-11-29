@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.fault-scratch/
+test-results/

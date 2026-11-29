@@ -1,0 +1,33 @@
+{
+  "name": "chronoseal-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "ChronoSeal role-based dashboard (read-mostly usability prototype; not part of the evaluated contribution)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sync-abi": "node scripts/sync-abi.mjs",
+    "test": "vitest run",
+    "test:fast": "vitest run --exclude test/integration/**",
+    "test:integration": "vitest run test/integration",
+    "faults": "node test/faults/run_faults.mjs"
+  },
+  "dependencies": {
+    "ethers": "6.17.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.8",
+    "@vitejs/plugin-react": "6.2.1",
+    "jsdom": "29.1.1",
+    "vite": "8.3.6",
+    "vitest": "5.1.0"
+  }
+}

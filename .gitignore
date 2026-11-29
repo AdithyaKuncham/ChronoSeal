@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Hardhat build artifacts and cache
+cache/
+artifacts/
+
+# Coverage and test reports
+coverage/
+coverage.json
+
+# Application runtime logs and uploads
+logs/
+uploads/
+out/
+
+# Throwaway wallet keys: never commit
+.sepolia-wallets/
